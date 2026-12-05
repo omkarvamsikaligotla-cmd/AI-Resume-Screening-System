@@ -1,0 +1,13 @@
+
+{
+    "name": "Candidate A",
+    "skills": [
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "MongoDB",
+        "FastAPI",
+        "JavaScript",
+        "Docker"
+    ]
+}

@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Candidate 1",
+        "required_match": 60.0,
+        "preferred_match": 60.0,
+        "final_score": 60.0,
+        "matched_required_skills": [
+            "Python",
+            "Machine Learning",
+            "MongoDB"
+        ],
+        "matched_preferred_skills": [
+            "JavaScript",
+            "Docker",
+            "Generative AI"
+        ],
+        "rank": 1
+    }
+]

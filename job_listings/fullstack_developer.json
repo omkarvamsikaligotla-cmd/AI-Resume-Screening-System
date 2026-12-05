@@ -1,0 +1,16 @@
+
+{
+    "job_title": "Full Stack Developer",
+    "company": "WebTech Solutions",
+    "required_skills": [
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "MongoDB"
+    ],
+    "preferred_skills": [
+        "Python",
+        "Git",
+        "Docker"
+    ]
+}

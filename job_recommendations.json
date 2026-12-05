@@ -1,0 +1,47 @@
+[
+    {
+        "job_title": "Machine Learning Engineer",
+        "company": "AI Solutions",
+        "required_match": 75.0,
+        "preferred_match": 100.0,
+        "final_score": 80.0,
+        "matched_required_skills": [
+            "Python",
+            "Machine Learning",
+            "Deep Learning"
+        ],
+        "missing_required_skills": [
+            "SQL"
+        ]
+    },
+    {
+        "job_title": "Full Stack Developer",
+        "company": "WebTech Solutions",
+        "required_match": 75.0,
+        "preferred_match": 66.67,
+        "final_score": 73.33,
+        "matched_required_skills": [
+            "JavaScript",
+            "Node.js",
+            "MongoDB"
+        ],
+        "missing_required_skills": [
+            "React.js"
+        ]
+    },
+    {
+        "job_title": "Python Developer",
+        "company": "ABC Technologies",
+        "required_match": 50.0,
+        "preferred_match": 66.67,
+        "final_score": 53.33,
+        "matched_required_skills": [
+            "Python",
+            "MongoDB"
+        ],
+        "missing_required_skills": [
+            "SQL",
+            "FastAPI"
+        ]
+    }
+]

@@ -1,0 +1,28 @@
+{
+    "missing_required_skills": [
+        "SQL",
+        "FastAPI"
+    ],
+    "missing_preferred_skills": [
+        "React.js",
+        "Git"
+    ],
+    "learning_suggestions": [
+        {
+            "skill": "SQL",
+            "recommendation": "Learn SQL fundamentals, joins, and database queries."
+        },
+        {
+            "skill": "FastAPI",
+            "recommendation": "Build REST APIs using FastAPI."
+        },
+        {
+            "skill": "React.js",
+            "recommendation": "Learn React.js components, hooks, and state."
+        },
+        {
+            "skill": "Git",
+            "recommendation": "Learn Git commands and version control."
+        }
+    ]
+}

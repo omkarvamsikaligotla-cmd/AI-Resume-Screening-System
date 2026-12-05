@@ -1,0 +1,214 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Screening System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <h2>AI Resume Screening</h2>
+        <span>Intelligent Job Recommendation System</span>
+    </nav>
+
+
+    <!-- MAIN CONTAINER -->
+    <main class="container">
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome">
+
+            <h1>AI-Powered Resume Analyzer</h1>
+
+            <p>
+                Upload your resume to analyze skills, identify skill gaps,
+                match jobs and get intelligent career recommendations.
+            </p>
+
+        </section>
+
+
+        <!-- UPLOAD RESUME -->
+        <section class="card upload-section">
+
+            <h2>Upload Your Resume</h2>
+
+            <form id="uploadForm">
+
+                <input
+                    type="file"
+                    id="resumeFile"
+                    accept=".pdf,.docx"
+                    required
+                >
+
+                <button type="submit" id="uploadButton">
+                    Upload Resume
+                </button>
+
+            </form>
+
+            <p id="uploadMessage"></p>
+
+        </section>
+
+
+        <!-- RESUME ANALYSIS -->
+        <section class="card">
+
+            <h2>Resume Analysis</h2>
+
+            <p id="resumeName">
+                No resume uploaded yet.
+            </p>
+
+            <button id="analyzeButton" disabled>
+                Analyze Resume
+            </button>
+
+        </section>
+
+
+        <!-- CANDIDATE PROFILE -->
+        <section class="card result-card">
+
+            <h2>Candidate Profile</h2>
+
+            <div id="candidateProfile">
+
+                <p>
+                    Upload and analyze your resume to view your candidate profile.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DASHBOARD RESULTS -->
+        <section class="dashboard">
+
+            <!-- EXTRACTED SKILLS -->
+            <div class="card result-card">
+
+                <h3>Extracted Skills</h3>
+
+                <div id="skillsResult">
+                    No skills available.
+                </div>
+
+            </div>
+
+
+            <!-- JOB MATCHING -->
+            <div class="card result-card">
+
+                <h3>Job Matching</h3>
+
+                <div id="matchingResult">
+                    No matching results.
+                </div>
+
+            </div>
+
+
+            <!-- SKILL GAP ANALYSIS -->
+            <div class="card result-card">
+
+                <h3>Skill Gap Analysis</h3>
+
+                <div id="skillGapResult">
+                    No skill gap results.
+                </div>
+
+            </div>
+
+
+            <!-- JOB RECOMMENDATIONS -->
+            <div class="card result-card">
+
+                <h3>Job Recommendations</h3>
+
+                <div id="jobRecommendations">
+                    No recommendations available.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VISUAL ANALYTICS DASHBOARD -->
+        <section class="card analytics-card">
+
+            <h2>Resume Analytics Dashboard</h2>
+
+            <p>
+                Visual insights into your resume skills,
+                job matching scores and skill gaps.
+            </p>
+
+
+            <!-- SKILLS DISTRIBUTION CHART -->
+            <div class="chart-container">
+
+                <h3>Skills Distribution</h3>
+
+                <canvas id="skillsChart"></canvas>
+
+            </div>
+
+
+            <!-- JOB RECOMMENDATION CHART -->
+            <div class="chart-container">
+
+                <h3>Job Recommendation Scores</h3>
+
+                <canvas id="jobsChart"></canvas>
+
+            </div>
+
+
+            <!-- SKILL GAP CHART -->
+            <div class="chart-container">
+
+                <h3>Skill Gap Analysis</h3>
+
+                <canvas id="skillGapChart"></canvas>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            AI Resume Screening and Intelligent Job Recommendation System
+        </p>
+
+    </footer>
+
+
+    <!-- CHART.JS LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

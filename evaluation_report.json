@@ -1,0 +1,40 @@
+{
+    "candidate_skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Machine Learning",
+        "Deep Learning",
+        "Generative AI",
+        "LangChain",
+        "LangGraph",
+        "LLMs",
+        "RAG",
+        "AI Agents",
+        "Docker",
+        "GitHub",
+        "Streamlit"
+    ],
+    "matched_required_skills": [
+        "Python",
+        "Machine Learning",
+        "MongoDB"
+    ],
+    "missing_required_skills": [
+        "SQL",
+        "FastAPI"
+    ],
+    "matched_preferred_skills": [
+        "JavaScript",
+        "Docker",
+        "Generative AI"
+    ],
+    "missing_preferred_skills": [
+        "React.js",
+        "Git"
+    ],
+    "required_skill_match_percentage": 60.0
+}

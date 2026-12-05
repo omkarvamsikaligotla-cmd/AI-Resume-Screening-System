@@ -1,0 +1,59 @@
+{
+    "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Machine Learning",
+        "Deep Learning",
+        "Generative AI",
+        "LangChain",
+        "LangGraph",
+        "LLMs",
+        "RAG",
+        "AI Agents",
+        "Docker",
+        "GitHub",
+        "Streamlit"
+    ],
+    "education": {
+        "Degree": [
+            "B.Tech"
+        ],
+        "CGPA": [
+            "9.05"
+        ],
+        "Graduation Period": [
+            [
+                "2024",
+                "2028"
+            ]
+        ]
+    },
+    "experience": [
+        {
+            "organization": "ANITS CSI Student Chapter",
+            "role": "Gen-AI & XAI Workshop Participant",
+            "duration": "Sep 2025",
+            "description": [
+                "Participated in a 2-Day Gen-AI and Explainable AI workshop and hackathon.",
+                "Learned AI model development, prompt engineering, and explainable AI concepts."
+            ]
+        },
+        {
+            "organization": "Smart Timetable AI Internship Program",
+            "role": "Agentic AI Intern",
+            "duration": "June 2026 \u2013 Aug 2026",
+            "description": [
+                "Built an Agentic AI-powered Smart Timetable Assistant using Python, LangChain, LangGraph, and Streamlit.",
+                "Gained practical experience in Generative AI and Agentic AI systems."
+            ]
+        }
+    ],
+    "projects": [
+        "Smart Timetable AI Assistant",
+        "Vehicle Service & Maintenance Reminder System"
+    ]
+}

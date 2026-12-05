@@ -1,0 +1,16 @@
+
+{
+    "job_title": "Machine Learning Engineer",
+    "company": "AI Solutions",
+    "required_skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "SQL"
+    ],
+    "preferred_skills": [
+        "Generative AI",
+        "LangChain",
+        "Docker"
+    ]
+}

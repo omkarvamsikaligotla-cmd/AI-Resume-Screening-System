@@ -1,0 +1,16 @@
+
+{
+    "job_title": "Python Developer",
+    "company": "ABC Technologies",
+    "required_skills": [
+        "Python",
+        "SQL",
+        "MongoDB",
+        "FastAPI"
+    ],
+    "preferred_skills": [
+        "Docker",
+        "Git",
+        "JavaScript"
+    ]
+}

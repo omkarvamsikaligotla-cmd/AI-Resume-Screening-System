@@ -1,0 +1,29 @@
+
+Job Title: Python Developer
+
+Required Skills:
+- Python
+- Machine Learning
+- SQL
+- MongoDB
+- FastAPI
+
+Preferred Skills:
+- JavaScript
+- React.js
+- Docker
+- Git
+- Generative AI
+
+Education:
+- Bachelor's degree in Computer Science or a related field.
+
+Experience:
+- 0–2 years of experience.
+
+Responsibilities:
+- Develop Python applications.
+- Build and integrate REST APIs.
+- Work with databases such as MongoDB and MySQL.
+- Implement machine learning solutions.
+- Write clean, maintainable, and reusable code.
